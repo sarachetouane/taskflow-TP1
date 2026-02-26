@@ -1,0 +1,31 @@
+package ma.dentalTech.entities.dossierMedical;
+
+import ma.dentalTech.entities.base.BaseEntity;
+public class Acte extends BaseEntity {
+
+    private Long idActe;
+    private String libelle;
+    private String categorie;
+    private Double prixDeBase;
+
+    public Acte() {}
+
+    public Acte(Long idActe, String libelle, String categorie, Double prixDeBase) {
+        this.idActe = idActe;
+        this.libelle = libelle;
+        this.categorie = categorie;
+        this.prixDeBase = prixDeBase;
+    }
+
+    public Long getIdActe() { return idActe; }
+    public void setIdActe(Long idActe) { this.idActe = idActe; }
+
+    public String getLibelle() { return libelle; }
+    public void setLibelle(String libelle) { this.libelle = libelle; }
+
+    public String getCategorie() { return categorie; }
+    public void setCategorie(String categorie) { this.categorie = categorie; }
+
+    public Double getPrixDeBase() { return prixDeBase; }
+    public void setPrixDeBase(Double prixDeBase) { this.prixDeBase = prixDeBase; }
+}
